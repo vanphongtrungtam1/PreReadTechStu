@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VSTEP Reading – Paraphrase Match – Student</title><link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="student" data-subject="reading">
+<header class="app-header">
+  <div class="brand"><div class="logos"><img class="logo" src="logo-cfl.jpg" alt="CFL"><img class="logo" src="logo-35-years.jpg" alt="35 years"></div>
+  <div class="brand-copy"><div class="eyebrow">VSTEP · Technology · Paraphrase Match <span class="teacher-mark">Student Version</span></div><h1>VSTEP Reading – Paraphrase Match</h1><p>Different words · Same meaning · Better answer choices</p></div></div>
+  <div class="header-actions"><button id="dictBtn" class="tool-btn" title="Dictionary">📖 Dictionary</button><button id="guideBtn" class="tool-btn" title="Guide">? Guide</button></div>
+</header>
+<div class="nav-wrap"><div id="exerciseTabs" class="exercise-tabs"></div></div>
+<main>
+  <section class="intro-card"><div><div class="eyebrow" id="sectionKicker">EXERCISE</div><h2 id="sectionTitle"></h2><p id="sectionDesc"></p></div><div class="score-pill"><strong id="scoreText">— / 10</strong><span>correct rows</span></div></section>
+  <div class="instructions"><span class="chip"><span class="dot-blue"></span>Fixed: No. + Read this</span><span class="chip"><span class="dot-red"></span>Drag: Equivalent expression</span><span class="chip">🇻🇳 Drag: Vietnamese meaning</span><span class="chip">🔊 Click to hear pronunciation</span></div>
+  <section class="table-shell"><div id="matchGrid" class="match-grid"></div></section>
+  <div class="action-bar"><button id="checkBtn" class="primary-btn">✓ Check</button><button id="resetBtn" class="secondary-btn">↻ Shuffle / Reset group</button><div id="feedback" class="feedback neutral">Not checked yet</div></div>
+</main>
+<div id="dictPopup" class="dict-popup" hidden><button class="dict-close" id="dictClose">×</button><div id="dictWord" class="dict-word"></div><p id="dictMeaning" class="dict-meaning"></p><button id="dictSpeak" class="dict-speak">🔊 Pronounce</button></div>
+<dialog id="guideDialog"><div class="dialog-head"><h3>How to use</h3><button class="dialog-close" data-close="guideDialog">×</button></div><div class="answer-body"><ol><li>Choose a part from the single navigation row. <b>Part x.1</b> is A2 and <b>Part x.2</b> is B1.</li><li>The first two columns are fixed. Drag the cards in the <b>Equivalent expression</b> and <b>Vietnamese meaning</b> columns up or down.</li><li>Click <b>🔊</b> to hear any English phrase. Turn on <b>Dictionary</b>, then click an English word to see its Vietnamese meaning.</li><li>Click <b>Check</b>. Green means correct; red means the card is in the wrong row.</li><li>Use <b>Shuffle / Reset group</b> to practise again.</li></ol></div></dialog>
+<dialog id="answerDialog"><div class="dialog-head"><h3>Teacher Answer Key</h3><button class="dialog-close" data-close="answerDialog">×</button></div><div id="answerBody" class="answer-body"></div></dialog>
+<script src="script.js"></script>
+</body></html>
